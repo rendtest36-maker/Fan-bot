@@ -1,0 +1,12 @@
+{
+  "name": "fan-channel-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "baileys": "7.1.1",
+    "pino": "^9.0.0",
+    "sharp": "^0.34.0"
+  }
+}
